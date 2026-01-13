@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="luokkakaavio.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="2.3483852"
+     inkscape:cx="340.87253"
+     inkscape:cy="228.45486"
+     inkscape:window-width="1920"
+     inkscape:window-height="1073"
+     inkscape:window-x="26"
+     inkscape:window-y="23"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="TriangleStart"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="TriangleStart"
+       markerWidth="5.3244081"
+       markerHeight="6.155385"
+       viewBox="0 0 5.3244081 6.1553851"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker1877"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="EmptyTriangleIn"
+       markerWidth="5.8241119"
+       markerHeight="6.7330775"
+       viewBox="0 0 5.8241121 6.7330776"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-fill;fill-rule:evenodd;stroke:context-stroke;stroke-width:2"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path1875" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="EmptyTriangleIn"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="EmptyTriangleIn"
+       markerWidth="5.8241119"
+       markerHeight="6.7330775"
+       viewBox="0 0 5.8241121 6.7330776"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-fill;fill-rule:evenodd;stroke:context-stroke;stroke-width:2"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path153" />
+    </marker>
+    <linearGradient
+       id="linearGradient844"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop842" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient846"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,3.8037213,35.897469)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient1046"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,-13.257484,56.781045)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient1067"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,19.500934,56.781046)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient1088"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,40.896621,35.897468)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient1323"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,-34.007281,35.89747)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient1481"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,-34.007282,20.315825)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient2071"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,21.514072,12.672187)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient2300"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,60.785684,10.390854)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient3159"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,-18.31899,5.5632441)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient844"
+       id="linearGradient3430"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.81116263,0,0,0.44122477,21.016995,-6.8445453)"
+       x1="87.439117"
+       y1="60.574642"
+       x2="123.3671"
+       y2="60.574642" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#2b2bff;stroke:url(#linearGradient846);stroke-width:0.179476;fill-opacity:1"
+       id="rect234"
+       width="29.143436"
+       height="11.141347"
+       x="74.731071"
+       y="57.053825" />
+    <rect
+       style="fill:#c3c3ff;stroke:url(#linearGradient1046);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-6"
+       width="29.143436"
+       height="11.141347"
+       x="57.669868"
+       y="77.937401" />
+    <rect
+       style="fill:#c1c1ff;stroke:url(#linearGradient1067);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-5"
+       width="29.143436"
+       height="11.141347"
+       x="90.428284"
+       y="77.937401" />
+    <rect
+       style="fill:#bcbcff;stroke:url(#linearGradient1088);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-56"
+       width="29.143436"
+       height="11.141347"
+       x="111.82396"
+       y="57.053825" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;fill:#000000;stroke-width:0.3"
+       x="92.097115"
+       y="46.40033"
+       id="text1145"><tspan
+         sodipodi:role="line"
+         id="tspan1143"
+         style="stroke-width:0.3;fill:#000000"
+         x="92.097115"
+         y="46.40033" /></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="79.439117"
+       y="63.478222"
+       id="text1201"><tspan
+         sodipodi:role="line"
+         id="tspan1199"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="79.439117"
+         y="63.478222">Component</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="64.064919"
+       y="85.046883"
+       id="text1205"><tspan
+         sodipodi:role="line"
+         id="tspan1203"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="64.064919"
+         y="85.046883">Resistor</tspan></text>
+    <rect
+       style="fill:#bcbcff;stroke:url(#linearGradient1323);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-6-9"
+       width="29.143436"
+       height="11.141347"
+       x="36.920074"
+       y="57.053825" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="39.211594"
+       y="63.541721"
+       id="text1205-1"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="39.211594"
+         y="63.541721">Voltage Source</tspan></text>
+    <rect
+       style="fill:#c1c1ff;stroke:url(#linearGradient1481);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-6-9-0"
+       width="29.143436"
+       height="11.141347"
+       x="36.920074"
+       y="41.472179" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="39.211594"
+       y="47.960075"
+       id="text1205-1-9"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2-3"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="39.211594"
+         y="47.960075">Current Source</tspan></text>
+    <rect
+       style="fill:#b3b3b3;stroke:url(#linearGradient3159);stroke-width:0.179476"
+       id="rect234-6-9-0-2"
+       width="29.143436"
+       height="11.141347"
+       x="52.608368"
+       y="26.719597" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="62.084068"
+       y="33.703526"
+       id="text1205-1-9-0"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2-3-23"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="62.084068"
+         y="33.703526">Node</tspan></text>
+    <rect
+       style="fill:#ff7aff;stroke:url(#linearGradient3430);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-6-9-0-2-5"
+       width="29.143436"
+       height="11.141347"
+       x="91.944351"
+       y="14.311808" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="98.771339"
+       y="21.244684"
+       id="text1205-1-9-0-9"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2-3-23-2"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="98.771339"
+         y="21.244684">Simulator</tspan></text>
+    <rect
+       style="fill:#ff7f2a;stroke:url(#linearGradient2071);stroke-width:0.179476"
+       id="rect234-6-9-0-0"
+       width="29.143436"
+       height="11.141347"
+       x="92.441422"
+       y="33.828541" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="101.54704"
+       y="41.000828"
+       id="text1205-1-9-6"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2-3-2"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="101.54704"
+         y="41.000828">Circuit</tspan></text>
+    <rect
+       style="fill:#8dff6f;stroke:url(#linearGradient2300);stroke-width:0.179476;fill-opacity:1"
+       id="rect234-6-9-0-0-1"
+       width="29.143436"
+       height="11.141347"
+       x="131.71303"
+       y="31.547209" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="143.07799"
+       y="38.377296"
+       id="text1205-1-9-6-8"><tspan
+         sodipodi:role="line"
+         id="tspan1203-2-3-2-7"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="143.07799"
+         y="38.377296">GUI</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="97.00605"
+       y="84.384727"
+       id="text1209"><tspan
+         sodipodi:role="line"
+         id="tspan1207"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="97.00605"
+         y="84.384727">Capacitor</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke-width:0.3"
+       x="117.77239"
+       y="64.21199"
+       id="text1213"><tspan
+         sodipodi:role="line"
+         id="tspan1211"
+         style="font-size:3.52778px;stroke-width:0.3"
+         x="117.77239"
+         y="64.21199">Inductor</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.245662px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker1877)"
+       d="M 79.946823,69.167223 76.494166,77.93267"
+       id="path1423"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.252095px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#EmptyTriangleIn)"
+       d="m 95.345328,69.24585 3.751405,8.582401"
+       id="path1425"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.246336px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker1877)"
+       d="m 104.93313,62.624498 h 6.89083"
+       id="path1427"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.246712px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker1877)"
+       d="M 73.599748,62.624498 H 66.063509"
+       id="path1429"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.238087px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#EmptyTriangleIn)"
+       d="m 66.145111,51.112064 7.734772,5.326411"
+       id="path1761"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.238786;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="m 105.58867,45.07562 -4.28204,11.095311"
+       id="path2100"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.25;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="M 131.71303,42.688557 104.86014,56.496375"
+       id="path2343"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.217022px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#TriangleStart);marker-end:url(#TriangleStart)"
+       d="m 130.86805,37.676501 -8.43719,1.842477"
+       id="path3003"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.24214px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="M 82.779434,57.073202 76.109052,38.769368"
+       id="path3200"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.25;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#TriangleStart);stroke-dasharray:none"
+       d="m 92.550659,39.385819 -10.07667,-3.2515"
+       id="path3202"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.255534px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="m 106.48809,25.496398 0.52671,7.372614"
+       id="path3471"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.245325px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="m 121.17258,25.534675 9.69233,5.480201"
+       id="path3473"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.258854;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="m 91.797037,22.259489 -9.116669,3.778853"
+       id="path3475"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 72.074158,18.847801 v 0"
+       id="path3477"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>
